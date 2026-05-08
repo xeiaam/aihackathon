@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tickets — AI-Slopathon 2027 ✨</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="sparkle">✨</div>
+    <div class="sparkle">⭐</div>
+    <div class="sparkle">✨</div>
+    <div class="sparkle">💫</div>
+    <div class="sparkle">⭐</div>
+
+    <header>
+        <nav>
+            <div class="logo">AI-SLOPATHON</div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="tickets.html" class="active">Tickets</a></li>
+                <li><button class="contact-btn" onclick="showContactPopup()">Contact</button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="tickets-header">
+            <h1>Choose Your Slop</h1>
+            <p>Two tiers. Infinite hallucinations. One unforgettable event.</p>
+        </section>
+
+        <section class="tickets-container">
+            <!-- STANDARD TICKET -->
+            <div class="ticket ticket-standard">
+                <div class="ticket-name">Standard</div>
+                <div class="ticket-tier">~ For the Aspiring Sloppist ~</div>
+                <div class="ticket-price">99,99€</div>
+                <ul class="ticket-features">
+                    <li>Full admission to the AI-Slopathon area</li>
+                    <li>Complimentary AI-curated gift bag</li>
+                    <li>Yearly membership to <strong>PigstAI™</strong>, the official AI-Slopathon AI-creating platform</li>
+                </ul>
+                <a href="#" class="ticket-buy">Get Slopped</a>
+            </div>
+
+            <!-- SLOP-KING TICKET -->
+            <div class="ticket ticket-king">
+                <div class="ticket-badge">Most Premium</div>
+                <div class="ticket-name">Slop-King</div>
+                <div class="ticket-tier">~ For the Truly Devoted ~</div>
+                <div class="ticket-price">999,99€</div>
+                <ul class="ticket-features">
+                    <li>Full admission to the AI-Slopathon area</li>
+                    <li>Complimentary AI-curated gift bag</li>
+                    <li>Yearly membership to <strong>PigstAI™</strong>, the official AI-Slopathon AI-creating platform</li>
+                    <li class="special"><strong>One (1) additional admission</strong> to be ceremonially sacrificed to the AI-gods</li>
+                </ul>
+                <a href="#" class="ticket-buy">Ascend to Royalty</a>
+            </div>
+        </section>
+
+        <section style="text-align: center; margin: 4rem auto; max-width: 800px;">
+            <p style="font-family: 'Dancing Script', cursive; font-size: 1.5rem; color: var(--gold-light); font-style: italic; line-height: 1.6;">
+                ✦ All sales are final. All hallucinations are guaranteed. ✦
+            </p>
+            <p style="font-family: 'Orbitron', sans-serif; font-size: 0.9rem; color: var(--white); margin-top: 1.5rem; opacity: 0.7; letter-spacing: 1px; line-height: 1.7;">
+                The AI-Slopathon is not responsible for emergent existential crises, unauthorized blockchain enlightenment, sentient confetti, or spontaneous prompt-engineering revelations. Sacrificed admissions are non-refundable. The AI-gods do not negotiate.
+            </p>
+        </section>
+    </main>
+
+    <!-- Contact Popup -->
+    <div class="popup-overlay" id="contactPopup">
+        <div class="popup-box">
+            <p class="popup-decoration">✦ Transmission Received ✦</p>
+            <h2>Stand By</h2>
+            <p>You will be contacted.</p>
+            <button class="popup-close" onclick="closeContactPopup()">Acknowledge</button>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2027 AI-Slopathon™ — All Hallucinations Reserved</p>
+        <p>Powered by PigstAI™ • Curated by Neural Networks • Approved by The AI-Gods</p>
+        <p class="footer-tagline">"Slop is Love. Slop is Life." ✦</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
